@@ -1,89 +1,89 @@
 {
-  "asof": "2026-12-07 08:15",
+  "asof": "2026-12-08 08:12",
   "cash": [
     {
       "name": "Rzepak – centralna Polska [PLN/t]",
-      "price": 2435.00,
-      "d": -30.00,
-      "w": 0.00,
-      "m": 105.00
+      "price": 2385.00,
+      "d": -50.00,
+      "w": -60.00,
+      "m": 90.00
     },
     {
       "name": "Pszenica konsumpcyjna – port Gdańsk/Gdynia [PLN/t]-grudzień",
-      "price": 1070.00,
-      "d": 0.00,
-      "w": -5.00,
-      "m": 40.00
+      "price": 1065.00,
+      "d": -5.00,
+      "w": -10.00,
+      "m": 45.00
     },
     {
       "name": "Kukurydza – port Gdańsk/Gdynia [PLN/t] - grudzień",
-      "price": 1020.00,
-      "d": 0.00,
-      "w": 15.00,
-      "m": 20.00
+      "price": 995.00,
+      "d": -25.00,
+      "w": -10.00,
+      "m": 35.00
     },
     {
       "name": "Śruta sojowa – port Gdańsk/Gdynia [PLN/t]",
-      "price": 2041.00,
-      "d": -14.00,
-      "w": -42.00,
-      "m": 234.00
+      "price": 2056.00,
+      "d": 15.00,
+      "w": -78.00,
+      "m": 228.00
     },
     {
       "name": "Śruta rzepakowa – centralna Polska [PLN/t]",
-      "price": 1328.00,
-      "d": -13.00,
-      "w": -18.00,
-      "m": 65.00
+      "price": 1343.00,
+      "d": 15.00,
+      "w": -30.00,
+      "m": 63.00
     },
     {
       "name": "Śruta słonecznikowa – granica PL–UA [PLN/t]",
-      "price": 1278.00,
-      "d": 24.00,
-      "w": -7.00,
-      "m": 124.00
+      "price": 1285.00,
+      "d": 7.00,
+      "w": 0.00,
+      "m": 139.00
     }
   ],
   "futures": [
     {
       "name": "Wheat MATIF (Mar'27)",
-      "close": 238.75,
+      "close": 236.25,
       "d1": null,
-      "d": 0.00,
-      "w": -1.50,
-      "m": 14.75
+      "d": -2.50,
+      "w": -4.50,
+      "m": 10.75
     },
     {
       "name": "Corn MATIF (Mar'27)",
-      "close": 267.50,
+      "close": 263.75,
       "d1": null,
-      "d": -1.75,
-      "w": -3.25,
-      "m": 19.75
+      "d": -3.75,
+      "w": -9.00,
+      "m": 16.50
     },
     {
       "name": "Rapeseed MATIF (Feb'27)",
-      "close": 529.00,
+      "close": 519.50,
       "d1": null,
-      "d": -5.00,
-      "w": -9.00,
-      "m": 1.00
+      "d": -9.50,
+      "w": -16.00,
+      "m": -3.25
     },
     {
       "name": "Soymeal CBOT (Jan, SMF27)",
-      "close": 350.10,
+      "close": 353.40,
       "d1": null,
-      "d": -2.80,
-      "w": -12.20,
-      "m": 31.50
+      "d": 3.30,
+      "w": -7.30,
+      "m": 34.20
     },
     {
       "name": "Rapemeal Neuss/Spyck (Styczeń)",
-      "close": 307.00,
+      "close": 310.00,
       "d1": null,
-      "d": 1.00,
-      "w": 7.00,
-      "m": 16.00
+      "d": 3.00,
+      "w": 3.00,
+      "m": 17.00
     }
   ]
 }
