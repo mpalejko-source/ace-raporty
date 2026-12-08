@@ -54,8 +54,8 @@
     "type": "folder",
     "category": "foldery",
     "alert_comment": "",
-    "updated": "2026-12-01",
-    "next_issue": "2026-12-08",
+    "updated": "2026-12-08",
+    "next_issue": "2026-12-15",
     "frequency": "tygodniowo"
   },
   "Pogoda": {
@@ -226,9 +226,9 @@
     "name": "Wskaźniki",
     "description": "Analiza relacji cenowych między surowcami i wskaźników względem ceny.",
     "path": "raporty/raporty-fundamentalne/wskazniki/",
-    "updated": "2026-12-01",
+    "updated": "2026-12-08",
     "frequency": "miesięcznie",
-    "next_issue": "2026-12-08",
+    "next_issue": "2026-12-15",
     "group": "raporty-fundamentalne",
     "section": "Raporty",
     "category": "zboza",
